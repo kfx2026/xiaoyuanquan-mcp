@@ -76,7 +76,7 @@ Claude Desktop（`claude_desktop_config.json`）／Cursor（`~/.cursor/mcp.json`
 
 | 工具 | 作用 | 关键参数 |
 |---|---|---|
-| `search_literature` | 站内 PMC 全文语料（约 153 万篇）检索，返回**带 PMID/PMCID 的真实题录**，可逐条回原文核对 | query, limit |
+| `search_literature` | 站内 PMC 全文语料（134,264 篇）检索，返回**带 PMID/PMCID 的真实题录**，可逐条回原文核对 | query, limit |
 
 ### 期刊档案（2）— 1011 本期刊，含 IF／分区／审稿周期／录用率／APC／预警标记
 
