@@ -1,31 +1,25 @@
 # 小圆圈医研站 · 科研算法引擎（MCP）
 
-> 平台站：https://med.wentangkeji.com ｜ 26 个工具 ｜ 7 个能力模块
-> 公网远程 StreamableHTTP 服务，客户端不需要本地安装任何东西。
+公网 StreamableHTTP 服务，26 个工具 / 7 个能力模块：统计计算、文献检索、期刊档案、以及你自己课题资产的只读访问。客户端不需要本地安装任何东西。
 
 ---
 
 ## 一、接入配置（魔搭 / 通用客户端）
-
-> 这一段必须排在最前面：魔搭只取第一个 `mcpServers` 块做部署检测，`type` 只认 `streamable_http`（下划线），
-> 写成 `http` 会报「基础信息解析失败」，块内不能有注释。
 
 ```json
 {
   "mcpServers": {
     "xiaoyuanquan-research": {
       "type": "streamable_http",
-      "url": "https://med.wentangkeji.com/mcp",
-      "headers": {
-        "Authorization": "Bearer TO_BE_FILLED"
-      }
+      "url": "https://med.wentangkeji.com/mcp"
     }
   }
 }
 ```
 
-密钥在 https://med.wentangkeji.com 登录后「用户中心 → API 密钥」创建，形如 `med_sk_...`。
-`tools/list` 不需要密钥即可浏览全部能力，只有 `tools/call` 执行时才校验。
+- **只读能力目录不需要密钥**：`initialize` 与 `tools/list` 匿名即可返回全部 26 个工具及参数说明。
+- **执行工具需要密钥**：在请求头加 `Authorization: Bearer med_sk_...`，密钥在 https://med.wentangkeji.com 登录后「用户中心 → API 密钥」创建。
+- `type` 只认 `streamable_http`（下划线）。写成 `http` 会报「基础信息解析失败」。
 
 ---
 
