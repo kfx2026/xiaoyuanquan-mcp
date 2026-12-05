@@ -9,7 +9,7 @@
 ```json
 {
   "mcpServers": {
-    "xiaoyuanquan-research": {
+    "xiaoyuanquan-research-mcp": {
       "type": "streamable_http",
       "url": "https://med.wentangkeji.com/mcp"
     }
